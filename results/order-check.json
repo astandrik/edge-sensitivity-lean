@@ -1,0 +1,48 @@
+{
+  "environment": {
+    "cpu": "Apple M5 Max",
+    "machine": "arm64",
+    "platform": "Darwin",
+    "os": "26.6.2",
+    "lean": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "python": "3.12.14",
+    "runner_threads": 1,
+    "binary_sha256": "b02bfba8e4e57405f508d84886422809575af159d3226483b1b8a19df24747db",
+    "code_sha256": {
+      "EdgeCore.lean": "88d88e036647e59c29e85c880c5b4704fe3c8b115be3528aa3f8ec59cdb7063f",
+      "Check.lean": "e87ec87a0125f1507f6853ceccc29275ea30cf473e98ede57c50862008e4d881",
+      "FastCheck.lean": "c9f32780122aa827b819ee1d14c4f3f30fb7c663f3a240b243e1b666d4c61174",
+      "Solver.lean": "fb0f2eceb7ed337b505b2e8d6669aa4f52d562b62d4344bec3452eea50592c51",
+      "Measure.lean": "91acd226ba2cea2fa0415386c140ae0ffa65e2074edf7f309f1134180b9b103c",
+      "fixtures.py": "2438ade92842996c23fa505f3690e154b70b124f5a7aa92a6fe972e8e38e60de",
+      "benchmark.py": "1bcc4e63abf0226a0756753901c387285d7c7ede07dbc80305055f2021ca440b",
+      "reference.py": "29a334f0df2f08c767def2e0efcf006c493781d70181277243d39f84bcc43bc2"
+    }
+  },
+  "wall_ns": [
+    1201823500,
+    1209809959,
+    1226866083,
+    1239134125,
+    1214597666,
+    1210919500,
+    1248502000,
+    1283549416,
+    1273778750,
+    1221382750,
+    1226577709,
+    1224266792,
+    1256593166,
+    1238546625,
+    1245784958,
+    1215704959,
+    1224839500,
+    1254006958,
+    1224940750,
+    1262539833,
+    1240726792,
+    1251653041,
+    1233830750,
+    1255300875
+  ]
+}

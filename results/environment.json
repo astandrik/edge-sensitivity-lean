@@ -1,0 +1,292 @@
+{
+  "start_utc": "2026-12-12T13:25:11.775628+00:00",
+  "target_ns": 3000000,
+  "environment": {
+    "cpu": "Apple M5 Max",
+    "machine": "arm64",
+    "platform": "Darwin",
+    "os": "26.6.2",
+    "lean": "Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "python": "3.12.14",
+    "runner_threads": 1,
+    "binary_sha256": "b02bfba8e4e57405f508d84886422809575af159d3226483b1b8a19df24747db",
+    "code_sha256": {
+      "EdgeCore.lean": "88d88e036647e59c29e85c880c5b4704fe3c8b115be3528aa3f8ec59cdb7063f",
+      "Check.lean": "e87ec87a0125f1507f6853ceccc29275ea30cf473e98ede57c50862008e4d881",
+      "FastCheck.lean": "c9f32780122aa827b819ee1d14c4f3f30fb7c663f3a240b243e1b666d4c61174",
+      "Solver.lean": "fb0f2eceb7ed337b505b2e8d6669aa4f52d562b62d4344bec3452eea50592c51",
+      "Measure.lean": "91acd226ba2cea2fa0415386c140ae0ffa65e2074edf7f309f1134180b9b103c",
+      "fixtures.py": "2438ade92842996c23fa505f3690e154b70b124f5a7aa92a6fe972e8e38e60de",
+      "benchmark.py": "1bcc4e63abf0226a0756753901c387285d7c7ede07dbc80305055f2021ca440b",
+      "reference.py": "29a334f0df2f08c767def2e0efcf006c493781d70181277243d39f84bcc43bc2"
+    }
+  },
+  "sessions": [
+    {
+      "run": 1,
+      "session": 0,
+      "wall_ns": 3170936584,
+      "load_before": [
+        5.6787109375,
+        5.96923828125,
+        6.0361328125
+      ],
+      "measured": 864
+    },
+    {
+      "run": 1,
+      "session": 1,
+      "wall_ns": 3147126917,
+      "load_before": [
+        5.6240234375,
+        5.953125,
+        6.02978515625
+      ],
+      "measured": 864
+    },
+    {
+      "run": 1,
+      "session": 2,
+      "wall_ns": 3135839458,
+      "load_before": [
+        5.6240234375,
+        5.953125,
+        6.02978515625
+      ],
+      "measured": 864
+    },
+    {
+      "run": 1,
+      "session": 3,
+      "wall_ns": 3136852041,
+      "load_before": [
+        5.81396484375,
+        5.98681640625,
+        6.041015625
+      ],
+      "measured": 864
+    },
+    {
+      "run": 1,
+      "session": 4,
+      "wall_ns": 3077391375,
+      "load_before": [
+        5.66845703125,
+        5.95361328125,
+        6.02880859375
+      ],
+      "measured": 864
+    },
+    {
+      "run": 1,
+      "session": 5,
+      "wall_ns": 3127241500,
+      "load_before": [
+        5.66845703125,
+        5.95361328125,
+        6.02880859375
+      ],
+      "measured": 864
+    },
+    {
+      "run": 1,
+      "session": 6,
+      "wall_ns": 3128496125,
+      "load_before": [
+        5.69482421875,
+        5.9541015625,
+        6.0283203125
+      ],
+      "measured": 864
+    },
+    {
+      "run": 1,
+      "session": 7,
+      "wall_ns": 3119485458,
+      "load_before": [
+        5.69482421875,
+        5.9541015625,
+        6.0283203125
+      ],
+      "measured": 864
+    },
+    {
+      "run": 1,
+      "session": 8,
+      "wall_ns": 3120701875,
+      "load_before": [
+        5.71923828125,
+        5.95458984375,
+        6.02783203125
+      ],
+      "measured": 864
+    },
+    {
+      "run": 1,
+      "session": 9,
+      "wall_ns": 3254390042,
+      "load_before": [
+        5.90185546875,
+        5.98828125,
+        6.0390625
+      ],
+      "measured": 864
+    },
+    {
+      "run": 1,
+      "session": 10,
+      "wall_ns": 3318651959,
+      "load_before": [
+        5.90185546875,
+        5.98828125,
+        6.0390625
+      ],
+      "measured": 864
+    },
+    {
+      "run": 1,
+      "session": 11,
+      "wall_ns": 3264717500,
+      "load_before": [
+        5.98974609375,
+        6.0048828125,
+        6.04443359375
+      ],
+      "measured": 864
+    },
+    {
+      "run": 2,
+      "session": 0,
+      "wall_ns": 3219087417,
+      "load_before": [
+        6.630859375,
+        6.13720703125,
+        6.0908203125
+      ],
+      "measured": 864
+    },
+    {
+      "run": 2,
+      "session": 1,
+      "wall_ns": 3239536917,
+      "load_before": [
+        6.630859375,
+        6.13720703125,
+        6.0908203125
+      ],
+      "measured": 864
+    },
+    {
+      "run": 2,
+      "session": 2,
+      "wall_ns": 3239417041,
+      "load_before": [
+        7.140625,
+        6.2509765625,
+        6.130859375
+      ],
+      "measured": 864
+    },
+    {
+      "run": 2,
+      "session": 3,
+      "wall_ns": 3229423375,
+      "load_before": [
+        7.12890625,
+        6.26318359375,
+        6.1357421875
+      ],
+      "measured": 864
+    },
+    {
+      "run": 2,
+      "session": 4,
+      "wall_ns": 3225286375,
+      "load_before": [
+        7.12890625,
+        6.26318359375,
+        6.1357421875
+      ],
+      "measured": 864
+    },
+    {
+      "run": 2,
+      "session": 5,
+      "wall_ns": 3254507084,
+      "load_before": [
+        7.0380859375,
+        6.2587890625,
+        6.134765625
+      ],
+      "measured": 864
+    },
+    {
+      "run": 2,
+      "session": 6,
+      "wall_ns": 3245537291,
+      "load_before": [
+        7.0380859375,
+        6.2587890625,
+        6.134765625
+      ],
+      "measured": 864
+    },
+    {
+      "run": 2,
+      "session": 7,
+      "wall_ns": 3274740209,
+      "load_before": [
+        6.87451171875,
+        6.23779296875,
+        6.1279296875
+      ],
+      "measured": 864
+    },
+    {
+      "run": 2,
+      "session": 8,
+      "wall_ns": 3222566750,
+      "load_before": [
+        7.20458984375,
+        6.31640625,
+        6.15625
+      ],
+      "measured": 864
+    },
+    {
+      "run": 2,
+      "session": 9,
+      "wall_ns": 3165440791,
+      "load_before": [
+        7.20458984375,
+        6.31640625,
+        6.15625
+      ],
+      "measured": 864
+    },
+    {
+      "run": 2,
+      "session": 10,
+      "wall_ns": 3121578875,
+      "load_before": [
+        6.94775390625,
+        6.27783203125,
+        6.1435546875
+      ],
+      "measured": 864
+    },
+    {
+      "run": 2,
+      "session": 11,
+      "wall_ns": 3134954583,
+      "load_before": [
+        6.71142578125,
+        6.23974609375,
+        6.130859375
+      ],
+      "measured": 864
+    }
+  ],
+  "calibration_wall_ns": 788727792,
+  "end_utc": "2026-12-12T13:26:30.218064+00:00"
+}

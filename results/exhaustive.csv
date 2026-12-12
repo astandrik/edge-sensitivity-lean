@@ -1,0 +1,6 @@
+n,graphs,terminals,insertions,increases,false_positive,false_negative,profile_disagreements,value_disagreements
+2,2,2,1,1,1,0,0,0
+3,8,24,36,24,9,6,0,0
+4,64,384,1152,600,120,156,0,0
+5,1024,10240,51200,22160,2700,4680,0,0
+6,32768,491520,3686400,1351200,102480,187800,0,0

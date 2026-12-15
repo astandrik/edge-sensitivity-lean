@@ -3,6 +3,11 @@
 Sharp limits of cut information and verified queries in Lean 4  
 Anton Standrik · AI Track draft 2 · 12 December 2026
 
+[Read the alphaXiv preprint (v2)](https://www.alphaxiv.org/abs/2612.edge-sensitivity-lean) for
+*Exactly n − 4 Auxiliary Bits for One Missing Cut Family*. The PDF attachment
+`OneCut-v2-source.zip` contains the new proof. It reuses six Lean modules from
+[the original project](https://github.com/astandrik/edge-sensitivity-lean/tree/010a500f9bba621ea34c90ea571fcd0d0d777e0a).
+
 For a fixed pair of distinct terminals s and t in a simple undirected graph,
 the index predicts the exact local edge connectivity after **one** new edge.
 Every query refers to the same original graph. Applying the answers as a

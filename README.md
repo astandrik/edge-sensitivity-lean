@@ -8,6 +8,11 @@ Anton Standrik · AI Track draft 2 · 12 December 2026
 `OneCut-v2-source.zip` contains the new proof. It reuses six Lean modules from
 [the original project](https://github.com/astandrik/edge-sensitivity-lean/tree/010a500f9bba621ea34c90ea571fcd0d0d777e0a).
 
+The [OneCut v2 archive on Zenodo (DOI 10.5281/zenodo.25319765)](https://doi.org/10.5281/zenodo.25319765)
+contains the new Lean proof and the earlier proof and benchmark project
+described below. Start with `ARCHIVE.md` in the ZIP. [BibTeX](papers.bib)
+has separate entries for the software and the [preprint](https://doi.org/10.83249/kqrv-m232).
+
 For a fixed pair of distinct terminals s and t in a simple undirected graph,
 the index predicts the exact local edge connectivity after **one** new edge.
 Every query refers to the same original graph. Applying the answers as a

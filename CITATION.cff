@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite the project and specify the commit you used."
+message: "For OneCut v2 and the accompanying v1 benchmarks, cite the Zenodo archive below. For other revisions, specify the commit used."
 title: "When Does One Edge Improve Connectivity?"
 type: software
 authors:
@@ -15,6 +15,21 @@ keywords:
   - graph theory
   - edge connectivity
   - formal verification
+preferred-citation:
+  type: software
+  title: "OneCut — Lean 4 proofs and benchmarks for single-edge insertion sensitivity"
+  authors:
+    - family-names: Standrik
+      given-names: Anton
+      orcid: "https://orcid.org/0009-0004-3091-4951"
+  version: "OneCut-v2"
+  date-released: "2026-12-15"
+  year: 2026
+  publisher:
+    name: Zenodo
+  doi: "10.5281/zenodo.25319765"
+  url: "https://zenodo.org/records/25319765"
+  license: Apache-2.0
 references:
   - type: unpublished
     title: "When Does One Edge Improve Connectivity? Exactly n − 4 Auxiliary Bits for One Missing Cut Family"
